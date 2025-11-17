@@ -1,6 +1,8 @@
 # HAPCAN Czech Community
 
-Welcome to the **HAPCAN Czech Community** organisation — below is a table of all the forked repositories of the original [HAPCAN Project](https://github.com/hapcan/).
+Welcome to the **HAPCAN Czech Community** organisation — below are tables of all the forked repositories of the original [HAPCAN Project](https://github.com/hapcan/).
+
+Some files (mostly .exe) were unfortunately not archived by the [Wayback Machine](https://web.archive.org/details/hapcan.com/) from the official website, they are in the [Software Backup repository](https://github.com/HAPCAN-Czech-Community/Software-Backup).
 
 | Software, Firmware                                                                     | Description                                                         | Fork last commit                                                                                                                                                        | Original last commit                                                                                                                    |
 | -------------------------------------------------------------------------------------- | ------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
